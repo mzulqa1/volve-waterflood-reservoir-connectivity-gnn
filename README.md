@@ -203,7 +203,6 @@ The trained GATv2 mechanism approached uniform ensemble aggregation and did not 
 .
 ├── README.md
 ├── figures/       # Seven integrated engineering and ML figures
-├── tables/        # Selected aggregate result tables, if published
 └── multimedia/
     └── volve_waterflood_gnn_showcase.gif
 ```
