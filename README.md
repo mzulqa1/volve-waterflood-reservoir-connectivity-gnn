@@ -226,6 +226,15 @@ The central contribution is an integrated, engineering-led workflow for assessin
 - Lundberg, S. M., and Lee, S.-I. (2017). [A Unified Approach to Interpreting Model Predictions](https://arxiv.org/abs/1705.07874). NeurIPS.
 - Sundararajan, M., Taly, A., and Yan, Q. (2017). [Axiomatic Attribution for Deep Networks](https://proceedings.mlr.press/v70/sundararajan17a.html). ICML.
 
+
+## Acknowledgments
+
+The author gratefully acknowledges the substantial assistance provided by ChatGPT (OpenAI) throughout the development of this project, including literature exploration, theoretical development, methodology design, Python implementation, machine-learning workflows, debugging, visualization, and technical documentation.
+
+This project demonstrates how collaboration between petroleum-engineering domain expertise and AI-assisted computational development can enable comprehensive engineering analyses and accelerate the integration of traditional reservoir engineering with modern data science.
+
+The engineering direction, methodological decisions, model evaluation, and physical interpretation of results were guided and reviewed by the author, who retains responsibility for the final technical content and conclusions.
+
 ---
 
 *Engineering interpretation and machine-learning evaluation of the Volve field: a technical portfolio case study.*
