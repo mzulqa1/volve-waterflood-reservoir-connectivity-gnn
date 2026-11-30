@@ -229,11 +229,7 @@ The central contribution is an integrated, engineering-led workflow for assessin
 
 ## Acknowledgments
 
-The author gratefully acknowledges the substantial assistance provided by ChatGPT (OpenAI) throughout the development of this project, including literature exploration, theoretical development, methodology design, Python implementation, machine-learning workflows, debugging, visualization, and technical documentation.
-
-This project demonstrates how collaboration between petroleum-engineering domain expertise and AI-assisted computational development can enable comprehensive engineering analyses and accelerate the integration of traditional reservoir engineering with modern data science.
-
-The engineering direction, methodological decisions, model evaluation, and physical interpretation of results were guided and reviewed by the author, who retains responsibility for the final technical content and conclusions.
+The author gratefully acknowledges the substantial assistance provided by ChatGPT (OpenAI) in reviewing technical literature, implementing reservoir engineering and machine-learning workflows in Python, debugging, visualization, and technical documentation. The author provided the petroleum-engineering expertise, technical direction, critical evaluation, and physical interpretation of the results.
 
 ---
 
